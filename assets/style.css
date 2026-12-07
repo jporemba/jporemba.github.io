@@ -28,8 +28,8 @@
   --link:          #1f5d8c;   /* glacier-lake blue */
 
   /* Publication topic tags */
-  --tag-tcs-bg:    #e7f0f7;
-  --tag-tcs-text:  #1f5d8c;
+  --tag-tcs-bg:    #dff1ec;   /* lagoon teal */
+  --tag-tcs-text:  #1b6656;
   --tag-fm-bg:     #f3ece0;
   --tag-fm-text:   #7a5418;
 
@@ -61,8 +61,8 @@
     --accent-soft:   #3a2226;
     --on-accent:     #1a1013;
     --link:          #7fb6e0;
-    --tag-tcs-bg:    #1d3142;
-    --tag-tcs-text:  #9cc8ea;
+    --tag-tcs-bg:    #16352f;
+    --tag-tcs-text:  #8fd3c3;
     --tag-fm-bg:     #3a2f1c;
     --tag-fm-text:   #e3c58f;
     color-scheme: dark;
@@ -280,6 +280,16 @@ main {
 
 
 /* 6. Publications page ---------------------------------------------------- */
+
+.profile-links {
+  margin: 0 0 12px;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+
+/* Co-author names: quiet until hovered */
+.pub-authors a { color: inherit; text-decoration-color: var(--muted); }
+.pub-authors a:hover { color: var(--accent); text-decoration-color: currentColor; }
 
 .author-order-note {
   margin: 0 0 32px;

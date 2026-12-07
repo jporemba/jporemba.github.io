@@ -25,6 +25,7 @@ Plain HTML and CSS with no build step. GitHub Pages serves the files as they are
 - Topic tag: `tag tag-tcs` (TCS) or `tag tag-fm` (Formal Methods).
 - Forthcoming papers: add `<span class="tag tag-forthcoming">To appear</span>`; delete it once published.
 - Wrap your name in `<span class="me">…</span>` to bold it.
+- Link a co-author by wrapping their name in `<a href="their homepage">…</a>`; it stays the text colour until hovered.
 
 **New CV** — replace `assets/cv.pdf` (keep the filename) and update "Last updated" in `cv.html`.
 
@@ -33,6 +34,8 @@ Plain HTML and CSS with no build step. GitHub Pages serves the files as they are
 **Add another tab** — copy `cv.html`, change its `<title>` and content, then add the link to the `<nav>` in *all* pages (the header is repeated in each file). Mark the current tab with `aria-current="page"`.
 
 **Add another photo pop-up** — copy the `<dialog class="lightbox">` block at the bottom of `index.html`, give it a new `id`, and add `data-lightbox="that-id"` to the button or link that should open it.
+
+**Link previews** — the `og:` lines in each page's `<head>` control how links look in Slack and email. They assume the site lives at `https://jporemba.github.io/`; update them if that changes.
 
 **New year** — update the `© 2026` footer in each of the three pages.
 
