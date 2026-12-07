@@ -433,7 +433,7 @@ main {
   .portrait { order: -1; max-width: 260px; }   /* photo above the bio */
   .contact li { flex-direction: column; gap: 0; }
 
-  .cv-embed { height: 70vh; }
+  .cv-embed { display: none; }   /* phones handle embedded PDFs poorly; the buttons still work */
 
   .lightbox-close { top: -44px; right: 0; }
 }

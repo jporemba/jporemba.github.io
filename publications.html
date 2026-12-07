@@ -19,6 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
   <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/coauthors.js" defer></script>
 </head>
 <body>
 
@@ -48,7 +49,7 @@
 
       <li class="pub">
         <h3 class="pub-title">Title</h3>
-        <p class="pub-authors"><a href="https://coauthor-homepage">A. Author</a> and <span class="me">J. Poremba</span></p>
+        <p class="pub-authors"><a data-coauthor="key">A. Author</a>   ← key from assets/coauthors.js and <span class="me">J. Poremba</span></p>
         <p class="pub-venue"><em>Venue (ABBR YEAR)</em>, pages.</p>
         <div class="pub-links">
           <span class="tag tag-tcs">TCS</span>                  ← or: <span class="tag tag-fm">Formal Methods</span>
@@ -64,8 +65,8 @@
     <ul class="pub-list">
       <li class="pub">
         <h3 class="pub-title">A Family of Well-Behaved Multiflow Instances</h3>
-        <p class="pub-authors"><span class="me">J. Poremba</span> and <a href="https://bshepherd.ca">F. B. Shepherd</a></p>
-        <p class="pub-venue"><em>Symposium on Simplicity in Algorithms (SOSA 2027)</em>. To appear.</p>
+        <p class="pub-authors"><span class="me">J. Poremba</span> and <a data-coauthor="shepherd">F. B. Shepherd</a></p>
+        <p class="pub-venue"><em>Symposium on Simplicity in Algorithms (SOSA 2027)</em>.</p>
         <div class="pub-links">
           <span class="tag tag-tcs">TCS</span>
           <span class="tag tag-forthcoming">To appear</span>
@@ -79,7 +80,7 @@
     <ul class="pub-list">
       <li class="pub">
         <h3 class="pub-title">Uncrossed Multiflows and Applications to Disjoint Paths</h3>
-        <p class="pub-authors"><a href="https://chekuri.cs.illinois.edu/">C. Chekuri</a>, G. Naves, <span class="me">J. Poremba</span>, and <a href="https://bshepherd.ca">F. B. Shepherd</a></p>
+        <p class="pub-authors"><a data-coauthor="chekuri">C. Chekuri</a>, G. Naves, <span class="me">J. Poremba</span>, and <a data-coauthor="shepherd">F. B. Shepherd</a></p>
         <p class="pub-venue"><em>Approximation, Randomization, and Combinatorial Optimization. Algorithms and Techniques (APPROX/RANDOM 2026)</em>, LIPIcs vol. 392, pp. 12:1–12:23.</p>
         <div class="pub-links">
           <span class="tag tag-tcs">TCS</span>
@@ -90,7 +91,7 @@
 
       <li class="pub">
         <h3 class="pub-title">Portus: Linking Alloy with SMT-Based Finite Model Finding</h3>
-        <p class="pub-authors">R. Dancy, <a href="https://cs.uwaterloo.ca/~nday/">N. A. Day</a>, O. Zila, K. Tariq, and <span class="me">J. Poremba</span></p>
+        <p class="pub-authors">R. Dancy, <a data-coauthor="day">N. A. Day</a>, O. Zila, K. Tariq, and <span class="me">J. Poremba</span></p>
         <p class="pub-venue"><em>IEEE Transactions on Software Engineering</em>, vol. 52, no. 2, pp. 488–508, Feb. 2026.</p>
         <div class="pub-links">
           <span class="tag tag-fm">Formal Methods</span>
@@ -100,7 +101,7 @@
 
       <li class="pub">
         <h3 class="pub-title">Unsplittable Flow Cut Gap in Undirected Graphs</h3>
-        <p class="pub-authors">D. Alemán Espinosa, <a href="https://nikhilkumar4.github.io/">N. Kumar</a>, <span class="me">J. Poremba</span>, and <a href="https://bshepherd.ca">F. B. Shepherd</a></p>
+        <p class="pub-authors"><a data-coauthor="aleman-espinosa">D. Alemán Espinosa</a>, <a data-coauthor="kumar">N. Kumar</a>, <span class="me">J. Poremba</span>, and <a data-coauthor="shepherd">F. B. Shepherd</a></p>
         <p class="pub-venue"><em>ACM-SIAM Symposium on Discrete Algorithms (SODA 2026)</em>, pp. 1570–1605.</p>
         <div class="pub-links">
           <span class="tag tag-tcs">TCS</span>
@@ -114,7 +115,7 @@
     <ul class="pub-list">
       <li class="pub">
         <h3 class="pub-title">Cut-Sufficient Directed 2-Commodity Multiflow Topologies</h3>
-        <p class="pub-authors"><span class="me">J. Poremba</span> and <a href="https://bshepherd.ca">F. B. Shepherd</a></p>
+        <p class="pub-authors"><span class="me">J. Poremba</span> and <a data-coauthor="shepherd">F. B. Shepherd</a></p>
         <p class="pub-venue"><em>Mathematical Programming, Series B</em>, vol. 210, pp. 793–814, Mar. 2025.</p>
         <div class="pub-links">
           <span class="tag tag-tcs">TCS</span>
@@ -133,7 +134,7 @@
     <ul class="pub-list">
       <li class="pub">
         <h3 class="pub-title">New Techniques for Static Symmetry Breaking in Many-Sorted Finite Model Finding</h3>
-        <p class="pub-authors"><span class="me">J. Poremba</span>, <a href="https://cs.uwaterloo.ca/~nday/">N. A. Day</a>, and A. Vakili</p>
+        <p class="pub-authors"><span class="me">J. Poremba</span>, <a data-coauthor="day">N. A. Day</a>, and A. Vakili</p>
         <p class="pub-venue"><em>IEEE Transactions on Software Engineering</em>, vol. 49, no. 6, pp. 3487–3503, Jun. 2023.</p>
         <div class="pub-links">
           <span class="tag tag-fm">Formal Methods</span>
@@ -145,7 +146,7 @@
 
   <!-- Footer: same on every page. -->
   <footer class="site-footer">
-    <div class="wrap">© 2026 Joseph Poremba</div>
+    <div class="wrap">© 2026– Joseph Poremba</div>
   </footer>
 
 </body>
